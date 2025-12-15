@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecurityLogSystem.Web", "SecurityLogSystem.Web\SecurityLogSystem.Web.csproj", "{351E628C-750B-4CA4-B1E3-49D4C8048780}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecurityLogSystem.Core", "SecurityLogSystem.Core\SecurityLogSystem.Core.csproj", "{2F449B0C-BAD3-4FB3-86D0-AB6C23337FBE}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SecurityLogSystem.Collector", "SecurityLogSystem.Collector\SecurityLogSystem.Collector.csproj", "{4CF657B8-72FD-42EC-9A0A-0156D6871249}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|x64 = Debug|x64
+		Debug|x86 = Debug|x86
+		Release|Any CPU = Release|Any CPU
+		Release|x64 = Release|x64
+		Release|x86 = Release|x86
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{351E628C-750B-4CA4-B1E3-49D4C8048780}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{351E628C-750B-4CA4-B1E3-49D4C8048780}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{351E628C-750B-4CA4-B1E3-49D4C8048780}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{351E628C-750B-4CA4-B1E3-49D4C8048780}.Debug|x64.Build.0 = Debug|Any CPU
+		{351E628C-750B-4CA4-B1E3-49D4C8048780}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{351E628C-750B-4CA4-B1E3-49D4C8048780}.Debug|x86.Build.0 = Debug|Any CPU
+		{351E628C-750B-4CA4-B1E3-49D4C8048780}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{351E628C-750B-4CA4-B1E3-49D4C8048780}.Release|Any CPU.Build.0 = Release|Any CPU
+		{351E628C-750B-4CA4-B1E3-49D4C8048780}.Release|x64.ActiveCfg = Release|Any CPU
+		{351E628C-750B-4CA4-B1E3-49D4C8048780}.Release|x64.Build.0 = Release|Any CPU
+		{351E628C-750B-4CA4-B1E3-49D4C8048780}.Release|x86.ActiveCfg = Release|Any CPU
+		{351E628C-750B-4CA4-B1E3-49D4C8048780}.Release|x86.Build.0 = Release|Any CPU
+		{2F449B0C-BAD3-4FB3-86D0-AB6C23337FBE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F449B0C-BAD3-4FB3-86D0-AB6C23337FBE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F449B0C-BAD3-4FB3-86D0-AB6C23337FBE}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{2F449B0C-BAD3-4FB3-86D0-AB6C23337FBE}.Debug|x64.Build.0 = Debug|Any CPU
+		{2F449B0C-BAD3-4FB3-86D0-AB6C23337FBE}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{2F449B0C-BAD3-4FB3-86D0-AB6C23337FBE}.Debug|x86.Build.0 = Debug|Any CPU
+		{2F449B0C-BAD3-4FB3-86D0-AB6C23337FBE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F449B0C-BAD3-4FB3-86D0-AB6C23337FBE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2F449B0C-BAD3-4FB3-86D0-AB6C23337FBE}.Release|x64.ActiveCfg = Release|Any CPU
+		{2F449B0C-BAD3-4FB3-86D0-AB6C23337FBE}.Release|x64.Build.0 = Release|Any CPU
+		{2F449B0C-BAD3-4FB3-86D0-AB6C23337FBE}.Release|x86.ActiveCfg = Release|Any CPU
+		{2F449B0C-BAD3-4FB3-86D0-AB6C23337FBE}.Release|x86.Build.0 = Release|Any CPU
+		{4CF657B8-72FD-42EC-9A0A-0156D6871249}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4CF657B8-72FD-42EC-9A0A-0156D6871249}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4CF657B8-72FD-42EC-9A0A-0156D6871249}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{4CF657B8-72FD-42EC-9A0A-0156D6871249}.Debug|x64.Build.0 = Debug|Any CPU
+		{4CF657B8-72FD-42EC-9A0A-0156D6871249}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{4CF657B8-72FD-42EC-9A0A-0156D6871249}.Debug|x86.Build.0 = Debug|Any CPU
+		{4CF657B8-72FD-42EC-9A0A-0156D6871249}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4CF657B8-72FD-42EC-9A0A-0156D6871249}.Release|Any CPU.Build.0 = Release|Any CPU
+		{4CF657B8-72FD-42EC-9A0A-0156D6871249}.Release|x64.ActiveCfg = Release|Any CPU
+		{4CF657B8-72FD-42EC-9A0A-0156D6871249}.Release|x64.Build.0 = Release|Any CPU
+		{4CF657B8-72FD-42EC-9A0A-0156D6871249}.Release|x86.ActiveCfg = Release|Any CPU
+		{4CF657B8-72FD-42EC-9A0A-0156D6871249}.Release|x86.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

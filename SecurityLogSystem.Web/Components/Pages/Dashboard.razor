@@ -1,0 +1,80 @@
+@page "/dashboard"
+@using SecurityLogSystem.Core
+@using SecurityLogSystem.Web.Services
+@inject LogRepository LogRepo
+@inject NavigationManager Nav
+@rendermode InteractiveServer
+
+<h1>Security Log Dashboard</h1>
+
+<div class="row mb-3">
+    <div class="col">
+        <input class="form-control" @bind="SearchQuery" placeholder="Search logs..." />
+    </div>
+    <div class="col-auto">
+        <button class="btn btn-primary" @onclick="RefreshLogs">Search</button>
+        <button class="btn btn-secondary" @onclick="RefreshLogs">Refresh</button>
+    </div>
+</div>
+
+<div class="table-responsive">
+    <table class="table table-striped table-hover">
+        <thead>
+            <tr>
+                <th>Time (UTC)</th>
+                <th>Level</th>
+                <th>Source</th>
+                <th>Message</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var log in Logs)
+            {
+                <tr class="@GetRowClass(log.Level)">
+                    <td>@log.Timestamp.ToString("yyyy-MM-dd HH:mm:ss")</td>
+                    <td>@log.Level</td>
+                    <td>@log.Source</td>
+                    <td>@log.Message</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>
+
+@code {
+    private List<LogEntry> Logs = new();
+    private string SearchQuery { get; set; } = "";
+    private System.Threading.Timer? _timer;
+
+    protected override void OnInitialized()
+    {
+        RefreshLogs();
+        // Auto-refresh every 5 seconds
+        _timer = new System.Threading.Timer(_ => 
+        {
+            InvokeAsync(() => 
+            {
+                RefreshLogs();
+                StateHasChanged();
+            });
+        }, null, 5000, 5000);
+    }
+
+    private void RefreshLogs()
+    {
+        Logs = LogRepo.Search(SearchQuery).ToList();
+    }
+
+    private string GetRowClass(string level) => level?.ToLower() switch
+    {
+        "error" => "table-danger",
+        "critical" => "table-dark text-danger",
+        "warning" => "table-warning",
+        _ => ""
+    };
+
+    public void Dispose()
+    {
+        _timer?.Dispose();
+    }
+}
